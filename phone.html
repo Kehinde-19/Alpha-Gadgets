@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Alpha - Gadgets</title>
+    <style>
+        * {
+            margin: 0px;
+        }
+        .body {
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        .header{
+            background-color: white;
+            color: black;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 50px 10px 50px;
+        }
+        .navlinks{
+            display: flex;
+            justify-content: space-between;
+            gap: 40px;
+        }
+        .navlinks a{
+            color: black;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .butdiv{
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+            align-items: center;
+        }
+        .btn{
+            background-color: black;
+            border: none;
+            border-radius: 10px;
+            color: white;
+            padding: 10px;
+        }
+        .herodiv{
+            background-color: rgb(18, 53, 94);
+            padding: 10px 50px 10px;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .hd{
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .hd2{
+
+        }
+        .img{
+            height: 300px;
+        }
+        .shopbtn{
+            padding: 7px;
+            border-radius: 10px;
+            width: 120px;
+            border: none;
+        }
+        .img2 {
+            width: 100px;
+        }
+        .productdiv{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 20px;
+
+        }
+        .dd{
+            padding: 50px;
+        }
+        .E{
+            text-align: center;
+        }
+        .e{
+            background-color: rgb(199, 195, 195);
+            width: 100px;
+            border-radius: 70px;
+            padding: 20px;
+            margin-bottom: 10px;
+        }
+        .f{
+          background-color: rgb(199, 195, 195);
+            width: 100px;
+            height: 100px;
+            border-radius: 70px;
+            padding: 20px;
+            margin-bottom: 10px;  
+        }
+        .customerdiv{
+            background-color: rgb(18, 53, 94);
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 50px 50px 50px 50px;
+        }
+        .zz{
+            text-align: center;
+        }
+        .parentff{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 30px 30px 30px 30px;
+        }
+        .ff{
+            padding: 30px 50px 30px 50px;
+            text-align: center;
+            background-color: rgb(191, 193, 194);
+            border-radius: 30px;
+        }
+        .special{
+            background-color: black;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            padding: 50px 50px 20px 50px;
+            margin: 0px;
+        }
+        .divs{
+            margin-top: 40px;
+            font-size: larger;
+            line-height: 50px;
+        }
+        .newtrend{
+            display: flex;
+            align-items: center;
+            background-color: rgb(70, 0, 128);
+            color: white;
+            padding: 30px;
+            line-height: 40px;
+            border-radius: 10px;
+        }
+        .nn{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 30px 50px 30px 50px;
+        }
+        .footer{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: black;
+            color: white;
+            padding: 20px 50px 20px 50px;
+        }
+        
+        @media (max-width: 1024px) {
+            .header {
+                padding: 10px 25px;
+            }
+            .herodiv {
+                padding: 20px 25px;
+            }
+            .dd {
+                padding: 30px;
+            }
+            .parentff {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 20px;
+            }
+            .ff {
+                width: calc(50% - 20px);
+                box-sizing: border-box;
+            }
+            .nn {
+                flex-direction: column;
+                gap: 20px;
+            }
+            .newtrend {
+                width: 100%;
+                box-sizing: border-box;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header {
+                flex-direction: column;
+                gap: 15px;
+                padding: 20px;
+                text-align: center;
+            }
+            .navlinks {
+                flex-direction: column;
+                gap: 10px;
+            }
+            .butdiv {
+                flex-direction: column;
+            }
+            .herodiv {
+                flex-direction: column;
+                text-align: center;
+                gap: 20px;
+                padding: 30px 20px;
+            }
+            .img {
+                height: 200px;
+            }
+            .productdiv {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 20px;
+            }
+            .E {
+                width: calc(50% - 10px);
+                box-sizing: border-box;
+            }
+            .customerdiv {
+                flex-direction: column;
+                gap: 30px;
+                padding: 30px 20px;
+            }
+            .parentff {
+                flex-direction: column;
+                align-items: center;
+                padding: 20px;
+                gap: 20px;
+            }
+            .ff {
+                width: 100%;
+                max-width: 320px;
+            }
+            .special {
+                flex-direction: column;
+                text-align: center;
+                gap: 20px;
+                padding: 30px 20px;
+            }
+            .nn {
+                flex-direction: column;
+                gap: 20px;
+                padding: 20px;
+            }
+            .newtrend {
+                flex-direction: column;
+                text-align: center;
+                gap: 15px;
+            }
+            .footer {
+                flex-direction: column;
+                gap: 10px;
+                text-align: center;
+                padding: 20px;
+            }
+            div[style*="padding: 50px"] {
+                padding: 20px !important;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .header h1 {
+                font-size: 1.4rem;
+            }
+            .herodiv h1 {
+                font-size: 1.4rem;
+            }
+            .img {
+                height: 150px;
+            }
+            .img2 {
+                width: 75px;
+            }
+            .E {
+                width: calc(50% - 10px);
+            }
+            .e, .f {
+                width: 70px;
+                padding: 15px;
+            }
+            .dd {
+                padding: 20px;
+            }
+            .special .divs h1 {
+                font-size: 1.3rem;
+            }
+            .special .divs {
+                font-size: 1rem;
+                line-height: 35px;
+            }
+            .newtrend h1 {
+                font-size: 1.3rem;
+            }
+            .btn {
+                padding: 8px 15px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body class="body">
+    <header class="header">
+        <h1>Alpha Gadgets</h1>
+        <div class="navlinks">
+            <a href="Accessories.html">Accessories</a>
+            <a href="">About Us</a>
+            <a href="">Collections</a>
+            <a href="Cart.html">Cart</a>
+            <a href="">Contact Us</a>
+        </div>
+        <div class="butdiv">
+            <a href="Login.html"><button class="btn">Log In</button></a>
+            <a href="Signup.html"><button class="btn">Sign Up</button></a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+     <div class="herodiv">
+        <div class="hd">
+            <h1>Explore Our Tech Collection <br>Perfect Gadgets</h1>
+            <p>In publishing and graphic design</p>
+            <a href="Accessories.html"><button class="shopbtn">Shop Now</button></a>
+        </div>
+        <div>
+            <img src="./m4-macbook-air-15-11-removebg-preview.png" alt="This is an Image" class="img">
+        </div>
+        <div class="hd2">
+            <img src="./a97f2a9b-e709-4e30-8995-a64db83c5995.jpg-removebg-preview.png" alt="This is an Image" class="img">
+        </div>
+     </div>
+     <!-- Products -->
+     <div class="dd">
+        <header>
+            <h4 style="color: purple; margin-bottom: 10px;">Categories</h4>
+            <p>Top Categories</p>
+        </header>
+        <div class="productdiv">
+        <div class="E">
+            <div class="e">
+                <img src="./iphone-14-pro-max-purple-removebg-preview.png" alt="This is an Image" class="img2">
+            </div>
+            <p>Phones</p>
+            <p>200+ Products</p>
+        </div>
+        <div class="E">
+            <div class="f">
+                <img src="./m4-macbook-air-15-11-removebg-preview.png" alt="This is an Image" class="img2">
+            </div>
+            <p>Laptops</p>
+            <p>150+ Products</p>
+        </div>
+        <div class="E">
+            <div class="f">
+                <img src="./alienware-aw3423dwf-4-1-removebg-preview.png" alt="This is an Image" class="img2">
+            </div>
+            <p>Monitors</p>
+            <p>50+ Products</p>
+        </div>
+        <div class="E">
+            <div class="e">
+                <img src="./239642_1740573813-removebg-preview.png" alt="This is an Image" class="img2">
+            </div>
+            <p>Powerbanks</p>
+            <p>30+ Products</p>
+        </div>
+        <div class="E">
+            <div class="e">
+                <img src="./2-removebg-preview.png" alt="This is an Image" class="img2">
+            </div>
+            <p>Games</p>
+            <p>15+ Products</p>
+        </div>
+        <div class="E">
+            <div class="e">
+                <img src="./a97f2a9b-e709-4e30-8995-a64db83c5995.jpg-removebg-preview.png" alt="This is an Image" class="img2">
+            </div>
+            <p>Headphones</p>
+            <p>25+ Products</p>
+        </div>
+        </div>
+     </div>
+     <div>
+        <!-- Customer Care -->
+        <div class="customerdiv">
+            <div class="zz">
+                <div>
+                    <img src="./handdrawn-delivery-truck-icon-isolated-600nw-2133041811-removebg-preview.png" alt="This is an Image" class="img2">
+                    <h3>Fast Delivery</h3>
+                    <p>Your orders get delivered in minutes</p>
+                </div>
+            </div>
+            <div class="zz">
+                <div>
+                    <img src="./images-removebg-preview.png" alt="This is an Image" class="img2">
+                    <h3>Free Delivery</h3>
+                    <p>Get your orders delivered for free</p>
+                </div>
+            </div>
+            <div class="zz">
+                <div>
+                    <img src="./images__1_-removebg-preview.png" alt="This is an Image" class="img2">
+                    <h3>Online Support</h3>
+                    <p>24/7 customer support system</p>
+                </div>
+            </div>
+            <div class="zz">
+                <div>
+                    <img src="./images__1_-removebg-preview.png" alt="This is an Image" class="img2">
+                    <h3>Online Support</h3>
+                    <p>24/7 customer support system</p>
+                </div>
+            </div>
+        </div>
+     </div>
+     <div>
+        <header>
+            <div style="display: flex; justify-content: space-between; align-items: center; padding: 50px;">
+                <div style="display: flex; justify-content: space-between; align-items: center; gap: 20px;">
+                    <h4 style="color: purple;">Categories</h4>
+                    <h4>Best seller</h4>
+                    <h4>Popular</h4>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center; gap: 20px;">
+                    <h1 style="color: red;"><</h1>
+                    <h1 style="color: red;">></h1>
+                </div>
+            </div>
+        </header>
+            <div class="parentff">
+                <div class="ff">
+                    <img src="./iphone-14-pro-max-purple-removebg-preview.png" alt="This is an image" class="img2">
+                    <p>Iphone 14</p>
+                    <p>$500</p>
+                    <a href="Accessories.html"><button class="btn" style="margin-top: 10px;">Shop Now</button></a><br><br>
+                    <a href="iphone14.html" style="color: black; text-decoration: none;">Click for the details</a>
+                </div>
+                <div class="ff">
+                    <img src="./239642_1740573813-removebg-preview.png" alt="This is an image" class="img2">
+                    <p>Powerbank</p>
+                    <p>$30</p>
+                    <a href="Accessories.html"><button class="btn" style="margin-top: 10px;">Shop Now</button></a><br><br>
+                    <a href="powerbank.html" style="color: black; text-decoration: none;">Click for the details</a>
+                </div>
+                <div class="ff">
+                    <img src="./2-removebg-preview.png" alt="This is an image" class="img2">
+                    <p>PS 4</p>
+                    <p>$200</p>
+                    <a href="Accessories.html"><button class="btn" style="margin-top: 10px;">Shop Now</button></a><br><br>
+                    <a href="Ps4.html" style="color: black; text-decoration: none;">Click for the details</a>
+                </div>
+                <div class="ff">
+                    <img src="./a97f2a9b-e709-4e30-8995-a64db83c5995.jpg-removebg-preview.png" alt="This is an image" class="img2">
+                    <p>Apple Watch</p>
+                    <p>$120</p>
+                    <a href="Accessories.html"><button class="btn" style="margin-top: 10px;">Shop Now</button></a><br><br>
+                    <a href="watch.html" style="color: black; text-decoration: none;">Click for the details</a>
+                </div>
+            </div>
+            <div class="special">
+                <div class="divs">
+                  <h3><i>TODAY SPECIAL OFFER</i></h3>
+                   <h1><i>TRAVELS LIGHT SOUNDS HEAVY</i></h1>
+                   <p><i>20+ HOURS PORTABLE PLAYTIME</i></p>
+                   <a href="Accessories.html"><button style="background-color: white; color: black; border-radius: 10px; padding: 10px 25px 10px 25px; border: none;">Check Now</button></a>
+                </div>
+                <div>
+                    <img src="./alienware-aw3423dwf-4-1-removebg-preview.png" alt="This is an image" class="img">
+                    </div>
+                </div>
+            </div>
+     </div>
+     <div class="nn">
+        <div class="newtrend">
+            <div>
+                <h1>New Trend</h1>
+                <p>ORIGINAL BRAND PRODUCT</p>
+                <button style="background-color: white; color: black; border-radius: 10px; padding: 10px 25px 10px 25px; border: none;">Add to Cart</button>
+            </div>
+        <div>
+            <img src="./a97f2a9b-e709-4e30-8995-a64db83c5995.jpg-removebg-preview.png" alt="This is an Image" class="img2">
+        </div>
+     </div>
+     <div class="newtrend">
+            <div>
+                <h1>New Trend</h1>
+                <p>ORIGINAL BRAND PRODUCT</p>
+                <button style="background-color: white; color: black; border-radius: 10px; padding: 10px 25px 10px 25px; border: none;">Add to Cart</button>
+            </div>
+        <div>
+            <img src="./a97f2a9b-e709-4e30-8995-a64db83c5995.jpg-removebg-preview.png" alt="This is an Image" class="img2">
+        </div>
+     </div>
+     <div class="newtrend">
+            <div>
+                <h1>New Trend</h1>
+                <p>ORIGINAL BRAND PRODUCT</p>
+                <button style="background-color: white; color: black; border-radius: 10px; padding: 10px 25px 10px 25px; border: none;">Add to Cart</button>
+            </div>
+        <div>
+            <img src="./a97f2a9b-e709-4e30-8995-a64db83c5995.jpg-removebg-preview.png" alt="This is an Image" class="img2">
+        </div>
+     </div>
+     </div>
+     <footer class="footer">
+        <h4>Copyright @ 2024 Gadgets || Created by Alpha</h4>
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px;">
+            <a href="" style="text-decoration: none; color: white;">Facebook</a>
+            <a href="" style="text-decoration: none; color: white;">X (Twitter)</a>
+            <a href="" style="text-decoration: none; color: white;">Instagram</a>
+        </div>
+     </footer>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Alpha - Gadgets - Cart</title>
+    <style>
+        *{
+            margin: 0px;
+        }
+        .body{
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        .header{
+            background-color: rgb(18, 53, 94);
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 50px 10px 50px;
+        }
+        .navlinks{
+            display: flex;
+            justify-content: space-between;
+            gap: 40px;
+        }
+        .btn{
+            background-color: white;
+            border: none;
+            border-radius: 10px;
+            color: black;
+            padding: 10px;
+        }
+        .img{
+            width: 100px;
+            background-color: rgb(199, 195, 195);
+            border-radius: 60px;
+        }
+        
+        @media (max-width: 768px) {
+            .header {
+                flex-direction: column;
+                gap: 15px;
+                padding: 15px 20px;
+                text-align: center;
+            }
+            .navlinks {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+            .butdiv {
+                display: flex;
+                gap: 10px;
+            }
+            div[style*="text-align: center"] a button {
+                width: 90% !important;
+            }
+        }
+        @media (max-width: 480px) {
+            .header h1 {
+                font-size: 1.3rem;
+            }
+            .navlinks {
+                font-size: 0.85rem;
+                gap: 8px;
+            }
+            div[style*="padding-top: 100px"] {
+                padding: 40px 15px !important;
+            }
+        }
+    </style>
+</head>
+<body class="body">
+    <header class="header">
+        <a href="phone.html" style="color: white; text-decoration: none;"><h1>Alpha Gadgets</h1></a>
+        <div class="navlinks">
+            <a href="phone.html" style="color: white; text-decoration: none;">Home</a>
+            <a href="Accessories.html" style="color: white; text-decoration: none;">Accessories</a>
+            <a href="" style="color: white; text-decoration: none;">About Us</a>
+            <a href="" style="color: white; text-decoration: none;">Collections</a>
+            <a href="" style="color: white; text-decoration: none;">Contact Us</a>
+        </div>
+        <div class="butdiv">
+            <a href="Login.html"><button class="btn">Log In</button></a>
+            <a href="Signup.html"><button class="btn">Sign Up</button></a>
+        </div>
+    </header>
+    <div style="text-align: center; padding-top: 100px;">
+            <img src="./empty-shopping-cart-black-isolated-600nw-2450732567-removebg-preview.png" alt="This is an Image" class="img">
+        <h1>Your cart is empty!</h1>
+        <p>Browse the Accessories to get some of our products</p>
+        <a href="phone.html"><button style="background-color: rgb(18, 53, 94); color: white; padding: 10px; margin-top: 20px; width: 700px; border: none; border-radius: 10px; box-shadow: 20;">Shop Now</button></a>
+        <a href="payment.html"><button style="background-color: rgb(18, 53, 94); color: white; padding: 10px; margin-top: 20px; width: 700px; border: none; border-radius: 10px; box-shadow: 20;">Proceed to Payment</button></a>
+    </div>
+</body>
+</html>

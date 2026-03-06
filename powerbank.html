@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Alpha - Gadgets - Powerbank</title>
+    <style>
+        *{
+            margin: 0px;
+        }
+        .body{
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        .header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: rgb(18, 53, 94);
+            color: white;
+            padding: 20px 50px 20px 50px;
+        }
+        .navlinks{
+            display: flex;
+            justify-content: space-between;
+            gap: 40px;
+        }
+        .img{
+            width: 80px;
+        }
+        .a{
+            padding: 20px 50px 20px 50px;
+        }
+        .details{
+            padding: 20px 50px 20px 50px;
+        }
+        .img2{
+            width: 300px;
+        }
+        .iphone{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: rgb(199, 195, 195);
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+            padding-top: 20px;
+            padding-bottom: 20px;
+            width: 600px;
+        }
+        .input{
+            width: 20px;
+            border-radius: 5px;
+            border-width: 1px;
+        }
+        .btn{
+            padding: 5px;
+            background-color: rgb(18, 53, 94);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            width: 100px;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+        .pd{
+            padding: 20px;
+            line-height: 30px;
+            background-color: rgb(199, 195, 195);
+            color: black;
+            border-bottom-left-radius: 10px;
+            border-bottom-right-radius: 10px;
+            width: 560px;
+        }
+        .o{
+            display: flex;
+        }
+        .footer{
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 20px 50px 20px 50px;
+        }
+        .Overview{
+            padding-top: 100px;
+            padding-left: 80px;
+        }
+        
+        @media (max-width: 768px) {
+            .header {
+                flex-direction: column;
+                gap: 15px;
+                padding: 15px 20px;
+                text-align: center;
+            }
+            .navlinks {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+            .a {
+                padding: 15px 20px;
+            }
+            .details {
+                padding: 15px 20px;
+            }
+            .iphone {
+                flex-direction: column;
+                align-items: center;
+                width: 100%;
+            }
+            .img2 {
+                width: 220px;
+            }
+            .pd {
+                width: calc(100% - 40px);
+            }
+            .Overview {
+                padding: 20px;
+            }
+        }
+        @media (max-width: 480px) {
+            .header h1 {
+                font-size: 1.3rem;
+            }
+            .navlinks {
+                gap: 10px;
+                font-size: 0.85rem;
+            }
+            .img {
+                width: 55px;
+            }
+            .img2 {
+                width: 160px;
+            }
+            .btn {
+                width: 100%;
+            }
+            .footer {
+                padding: 15px 20px;
+                font-size: 0.85rem;
+            }
+        }
+    </style>
+</head>
+<body class="body">
+    <header class="header">
+        <a href="phone.html" style="color: white; text-decoration: none;"><h1>Alpha Gadgets</h1></a>
+        <div class="navlinks">
+            <a href="Accessories.html" style="text-decoration: none; color: white;">Accessories</a>
+            <a href="" style="text-decoration: none; color: white;">About Us</a>
+            <a href="" style="text-decoration: none; color: white;">Collections</a>
+            <a href="" style="text-decoration: none; color: white;">Contact Us</a>
+        </div>
+        <div>
+            <a href="Cart.html"><img src="./empty-shopping-cart-black-isolated-600nw-2450732567-removebg-preview.png" alt="This is an Image" class="img"></a>
+        </div>
+    </header>
+    <div>
+        <header class="a">
+            <a href="phone.html" style="text-decoration: none; color: black;">Home</a> >
+            <a href="" style="text-decoration: none; color: black;">Powerbank</a>
+        </header>
+        <div class="o">
+        <div class="details">
+            <h3>Powerbank</h3><br>
+            <div class="iphone">
+                <img src="./239642_1740573813-removebg-preview.png" alt=" This is an Image" class="img2">
+                <img src="./239642_1740573813-removebg-preview.png" alt="This is an image" class="img2">
+            </div>
+            <div class="pd">
+                <h3>Powerbank / Black / New</h3>
+                <p>Product Code:11frd0</p>
+                <p>Brand: Oraimo</p>
+                <h4>$30</h4>
+                <form action="#">
+                    <label for="#">Quantity</label>
+                    <input type="text" class="input">
+                </form>
+                <p>Call for more details: +234 706 548 4457</p>
+                <button class="btn">Add to Cart</button>
+                <p>Available for</p>
+                <ul>
+                    <ol>Pick-up & pay on collection</ol>
+                    <ol>Alpha Gadgets Store</ol>
+                    <ol>Pay on Delivery</ol>
+                </ul>
+            </div>
+        </div>
+        <div class="Overview">
+            <h4 style="color: purple;">Overview</h4>
+            <ul style="line-height: 30px;">
+                <ol>Charge Multiple devices at once</ol>
+                <ol>Fast and stable power delivery</ol>
+                <ol>Portable Carry handle</ol>
+                <ol>Easy to carry for travels and Outdoor activities</ol>
+                <ol>Durable and strong body</ol>
+                <ol>Durable Ceramic Sheild front</ol>
+                <ol>Built for long term</ol>
+            </ul>
+            <h4 style="color: purple; margin-top: 50px;">Descriptions</h4>
+            <ul style="line-height: 30px;">
+                <ol>Weight: 0.50 kg</ol>
+                <ol>Color: Black</ol>
+                <ol>warranty Period: 3 Months</ol>
+                <ol>OS: Android OS</ol>
+                <ol>Brand: Oraimo</ol>
+            </ul>
+        </div>
+        </div>
+    <footer class="footer">
+        <h4>Copyright @ 2024 Gadgets || Created by Alpha</h4>
+     </footer>
+</body>
+</html>

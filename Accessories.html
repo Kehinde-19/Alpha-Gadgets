@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Alpha - Gadgets - Accessories</title>
+    <style>
+        *{
+            margin: 0;
+        }
+        .body{
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        .header{
+            background-color: rgb(18, 53, 94);
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 50px 10px 50px;
+        }
+        .navlinks{
+            display: flex;
+            justify-content: space-between;
+            gap: 40px;
+        }
+        .btn{
+            background-color: white;
+            border: none;
+            border-radius: 10px;
+            color: black;
+            padding: 10px;
+        }
+        .Accessories{
+            display: grid;
+            grid-template-columns: repeat(4, 300px);
+            gap: 20px;
+            justify-content: center;
+            margin-top: 40px;
+            margin-bottom: 40px;
+        }
+        .grid{
+            width: 300px;
+            height: 300px;
+            background-color: rgb(191, 193, 194);
+            color: black;
+            text-align: center;
+            border-radius: 20px;
+        } 
+        .footer{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: black;
+            color: white;
+            padding: 20px 50px 20px 50px;
+        }
+        .input{
+            padding: 7px;
+            justify-content: center;
+            width: 250px;
+            margin: 30px;
+            border-radius: 10px;
+            border-width: 1px;
+
+        }
+        .form{
+            padding-left: 50px;
+            padding-right: 50px;
+        }
+        .img{
+            width: 220px;
+            padding: 5px;
+        }
+        
+        @media (max-width: 768px) {
+            .header {
+                flex-direction: column;
+                gap: 15px;
+                padding: 15px 20px;
+                text-align: center;
+            }
+            .navlinks {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+            .butdiv {
+                display: flex;
+                gap: 10px;
+            }
+            .form {
+                padding-left: 20px;
+                padding-right: 20px;
+            }
+            .input {
+                width: 100%;
+                margin: 15px 0;
+                box-sizing: border-box;
+            }
+        }
+        @media (max-width: 480px) {
+            .header h1 {
+                font-size: 1.3rem;
+            }
+            .Accessories {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 12px;
+                padding: 0 12px;
+            }
+            .grid {
+                height: auto;
+                padding: 10px 5px;
+            }
+            .grid h3 {
+                font-size: 0.85rem;
+            }
+            .img {
+                width: 90%;
+                max-width: 160px;
+            }
+            .footer {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body class="body">
+    <header class="header">
+        <a href="phone.html" style="color: white; text-decoration: none;"><h1>Alpha Gadgets</h1></a>
+        <div class="navlinks">
+            <a href="phone.html" style="color: white; text-decoration: none;">Home</a>
+            <a href="" style="color: white; text-decoration: none;">About Us</a>
+            <a href="" style="color: white; text-decoration: none;">Collections</a>
+            <a href="" style="color: white; text-decoration: none;">Contact Us</a>
+        </div>
+        <div class="butdiv">
+            <a href="Login.html"><button class="btn">Log In</button></a>
+            <a href="Signup.html"><button class="btn">Sign Up</button></a>
+        </div>
+    </header>
+    <div class="form">
+        <form action="#">
+            <select name="#" id="#" class="input">
+                <option value="#">Select Categories</option>
+                <option value="#">Phones</option>
+                <option value="#">Phone Accessories</option>
+                <option value="#">powerbanks</option>
+                <option value="#">Laptops</option>
+                <option value="#">Laptop Accessories</option>
+                <option value="#">Games</option>
+                <option value="#">Gaming Accessories</option>
+                <option value="#">Home Appliances</option>
+
+            </select>
+        </form>
+    </div>
+    <div class="Accessories">
+        <div class="grid">
+            <img src="./iphone-14-pro-max-purple-removebg-preview.png" alt="This is an Image" class="img">
+                <h3>Iphone 14</h3>
+             <button style="background-color: rgb(18, 53, 94); padding: 5px; color: white; border: none; border-radius: 5px; width: 120px;margin-top: 5px;">Add to cart</button>
+        </div>
+        <div class="grid">
+            <img src="./045c6c49-4712-46be-9a4b-4b43199f666f.jpeg" alt="This is an Image" class="img">
+                <h3>Camera Detector</h3>
+                <button style="background-color: rgb(18, 53, 94); padding: 5px; color: white; border: none; border-radius: 5px; width: 120px;margin-top: 5px;">Add to cart</button>
+            </div>
+        <div class="grid">
+            <img src="./18ad75f8-1d45-460a-a14b-ec65409afc24.jpeg" alt="This is an Image" class="img">
+                <h3>Camera</h3>
+                <button style="background-color: rgb(18, 53, 94); padding: 5px; color: white; border: none; border-radius: 5px; width: 120px;margin-top: 5px;">Add to cart</button>
+            </div>
+        <div class="grid">
+            <img src="./1ff40939-b42e-493d-bec4-83c1b64351cc.jpeg" alt="This is an Image" class="img">
+                <h3>Radio</h3>
+            <button style="background-color: rgb(18, 53, 94); padding: 5px; color: white; border: none; border-radius: 5px; width: 120px;margin-top: 5px;">Add to cart</button>
+        </div>
+        <div class="grid">
+            <img src="./2-removebg-preview.png" alt="This is an Image" class="img">
+                <h3>Ps 4</h3>
+            <button style="background-color: rgb(18, 53, 94); padding: 5px; color: white; border: none; border-radius: 5px; width: 120px;margin-top: 5px;">Add to cart</button>
+        </div>
+        <div class="grid">
+            <img src="./239642_1740573813-removebg-preview.png" alt="This is an Image" class="img">
+                <h3>Powerbank</h3>
+            <button style="background-color: rgb(18, 53, 94); padding: 5px; color: white; border: none; border-radius: 5px; width: 120px;margin-top: 5px;">Add to cart</button>
+        </div>
+        <div class="grid">
+            <img src="./3b31961b-0cbc-4046-9ab6-b15d44738a19.jpeg" alt="This is an Image" class="img">
+                <h3>Adapter</h3>
+            <button style="background-color: rgb(18, 53, 94); padding: 5px; color: white; border: none; border-radius: 5px; width: 120px;margin-top: 5px;">Add to cart</button>
+        </div>
+        <div class="grid">
+            <img src="./5619bf1a-e158-4280-b0c4-942828824bd4.jpeg" alt="This is an Image" class="img">
+                <h3>Wireless Speaker</h3>
+            <button style="background-color: rgb(18, 53, 94); padding: 5px; color: white; border: none; border-radius: 5px; width: 120px;margin-top: 5px;">Add to cart</button>
+        </div>
+        <div class="grid">
+            <img src="./5bb21a81-1769-4f55-9fb0-ea8d59ac0112.jpeg" alt="This is an Image" class="img">
+                <h3>Wireless Mouse</h3>
+            <button style="background-color: rgb(18, 53, 94); padding: 5px; color: white; border: none; border-radius: 5px; width: 120px;margin-top: 5px;">Add to cart</button>
+        </div>
+        <div class="grid">
+            <img src="./60cb7ba8-eeb1-4e72-976f-a1a438270b59.jpeg" alt="This is an Image" class="img">
+                <h3>Wireless Keyboard</h3>
+            <button style="background-color: rgb(18, 53, 94); padding: 5px; color: white; border: none; border-radius: 5px; width: 120px;margin-top: 5px;">Add to cart</button>
+        </div>
+        <div class="grid">
+            <img src="./749827b2-7f4c-4bc8-80b1-cdf59ee695b3.jpeg" alt="This is an Image" class="img">
+                <h3>Flat Screen</h3>
+            <button style="background-color: rgb(18, 53, 94); padding: 5px; color: white; border: none; border-radius: 5px; width: 120px;margin-top: 5px;">Add to cart</button>
+        </div>
+        <div class="grid">
+            <img src="./77b5c694-ff9b-4d3f-bd12-6603fc159964.jpeg" alt="This is an Image" class="img">
+                <h3>Projector</h3>
+            <button style="background-color: rgb(18, 53, 94); padding: 5px; color: white; border: none; border-radius: 5px; width: 120px;margin-top: 5px;">Add to cart</button>
+        </div>
+        <div class="grid">
+            <img src="./7b9611d3-4eaa-4650-acfb-88c2c3201ada.jpeg" alt="This is an Image" class="img">
+                <h3>Headphone</h3>
+            <button style="background-color: rgb(18, 53, 94); padding: 5px; color: white; border: none; border-radius: 5px; width: 120px;margin-top: 5px;">Add to cart</button>
+        </div>
+        <div class="grid">
+            <img src="./95d6cedf-37ae-49a5-9e55-8f2286fe16fb.jpeg" alt="This is an Image" class="img">
+                <h3>Fan</h3>
+            <button style="background-color: rgb(18, 53, 94); padding: 5px; color: white; border: none; border-radius: 5px; width: 120px;margin-top: 5px;">Add to cart</button>
+        </div>
+        <div class="grid">
+            <img src="./a2a4d3c5-3ab0-48f9-b0b4-9c219717b0cb.jpeg" alt="This is an Image" class="img">
+                <h3>Wireless Phone Charger</h3>
+            <button style="background-color: rgb(18, 53, 94); padding: 5px; color: white; border: none; border-radius: 5px; width: 120px;margin-top: 5px;">Add to cart</button>
+        </div>
+        <div class="grid">
+            <img src="./a5b3b38f-1ba4-43e6-bc79-e35180cd830e.jpeg" alt="This is an Image" class="img">
+                <h3>Wireless Car Charger</h3>
+            <button style="background-color: rgb(18, 53, 94); padding: 5px; color: white; border: none; border-radius: 5px; width: 120px;margin-top: 5px;">Add to cart</button>
+        </div>
+        <div class="grid">
+            <img src="./b2bf9f52-8381-4640-97b9-98f2404db55b.jpeg" alt="This is an Image" class="img">
+                <h3>Monitor Light</h3>
+            <button style="background-color: rgb(18, 53, 94); padding: 5px; color: white; border: none; border-radius: 5px; width: 120px;margin-top: 5px;">Add to cart</button>
+        </div>
+        <div class="grid">
+            <img src="./a97f2a9b-e709-4e30-8995-a64db83c5995.jpg-removebg-preview.png" alt="This is an Image" class="img">
+                <h3>Apple Watch</h3>
+            <button style="background-color: rgb(18, 53, 94); padding: 5px; color: white; border: none; border-radius: 5px; width: 120px;margin-top: 5px;">Add to cart</button>
+        </div>
+        <div class="grid">
+            <img src="./bf33d7a1-16ff-456d-8a67-f79389a8152f.jpeg" alt="This is an Image" class="img">
+                <h3>Led Light</h3>
+            <button style="background-color: rgb(18, 53, 94); padding: 5px; color: white; border: none; border-radius: 5px; width: 120px;margin-top: 5px;">Add to cart</button>
+        </div>
+        <div class="grid">
+            <img src="./c45edb61-78b8-47c8-8c30-b50ab964ad41.jpeg" alt="This is an Image" class="img">
+                <h3>Game Pad</h3>
+                <button style="background-color: rgb(18, 53, 94); padding: 5px; color: white; border: none; border-radius: 5px; width: 120px;margin-top: 5px;">Add to cart</button>
+            </div>
+    </div>
+    <footer class="footer">
+        <h4>Copyright @ 2024 Gadgets || Created by Alpha</h4>
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px;">
+            <a href="" style="text-decoration: none; color: white;">Facebook</a>
+            <a href="" style="text-decoration: none; color: white;">X (Twitter)</a>
+            <a href="" style="text-decoration: none; color: white;">Instagram</a>
+        </div>
+     </footer>
+</body>
+</html>

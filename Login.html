@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Alpha - Gadgets - Log in</title>
+    <style>
+        .body{
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            background-color:rgb(18, 53, 94);
+            color: white;
+        }
+        .b{
+            text-align: center;
+            margin-top: 150px;
+        }
+        .input{
+            background-color: honeydew;
+            border-radius: 5px;
+            border-width: 1px;
+            padding: 5px;
+        }
+        .btn{
+            padding: 7px;
+            border-radius: 15px;
+            border: none;
+            width: 100px;
+            background-color: white;
+            color: black;
+        }
+        .backbtn{
+            padding: 5px;
+            width: 100px;
+            border-radius: 15px;
+            border: none;
+            background-color: rgba(0, 0, 0, 0.356);
+            color: white;
+        }
+        @media (max-width: 768px) {
+            .b {
+                margin-top: 80px;
+                padding: 20px;
+            }
+            .input {
+                width: 90%;
+                box-sizing: border-box;
+            }
+            .btn {
+                width: 150px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .b {
+                margin-top: 40px;
+                padding: 15px;
+            }
+            .b h1 {
+                font-size: 1.5rem;
+            }
+            .input {
+                width: 100%;
+                font-size: 1rem;
+                padding: 8px;
+            }
+            .btn {
+                width: 100%;
+                padding: 10px;
+                font-size: 1rem;
+            }
+            .backbtn {
+                width: 80px;
+                font-size: 0.85rem;
+            }
+        }
+    </style>
+</head>
+<body class="body">
+    <header>
+        <a href="phone.html"><button class="backbtn">Back</button></a>
+    </header>
+    <div class="b">
+    <h1>Welcome Back</h1>
+    <form action="#">
+        <label for="#">Email Address</label><br>
+        <input type="text" class="input" required>
+    </form><br>
+    <form action="#">
+        <label for="#">Password</label><br>
+        <input type="password" class="input" required>
+    </form><br>
+    <p>Forgotten Password? <a href="forgottenpassword.html" style="text-decoration: none; color: white;">Click Here</a></p>
+    <a href="phone.html"><button class="btn">Log In</button></a>
+    <p>Don't have an account yet? <a href="Signup.html" style="text-decoration: none; color: white;">Create One</a></p>
+    </div>
+</body>
+</body>
+</html>
